@@ -6,15 +6,15 @@ from config import *
 
 app = Flask(__name__)
 
-bucket = blanken-employee
+bucket = custombucket
 region = customregion
 
 db_conn = connections.Connection(
-    host=employee.cslbfxyuizi9.us-east-1.rds.amazonaws.com,
+    host=customhost,
     port=3306,
-    user=blanken,
-    password=choong1122,
-    db=employee
+    user=customuser,
+    password=custompass,
+    db=customdb
 
 )
 output = {}
