@@ -1,6 +1,6 @@
 customhost = "employee.cslbfxyuizi9.us-east-1.rds.amazonaws.com"
-customuser = "blanken"
-custompass = "choong1122"
+customuser = "admin"
+custompass = "admin123"
 customdb = "employee"
 custombucket = "blanken-employee"
 customregion = "us-east-1"
